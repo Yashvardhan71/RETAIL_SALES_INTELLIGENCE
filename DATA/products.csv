@@ -1,0 +1,501 @@
+product_id,product_name,category_id,unit_price,unit_cost
+1,iPhone 15,1,6597.11,4861
+2,Samsung Galaxy S24,1,3339.18,2706
+3,Dell Laptop,1,1044.44,691
+4,HP Laptop,1,4778.07,3075
+5,Sony Smart TV,1,5543.64,3553
+6,Boat Earbuds,1,860.74,557
+7,JBL Speaker,1,4269.16,2798
+8,Canon DSLR,1,4510.55,3035
+9,Logitech Mouse,1,1603.03,1214
+10,Mechanical Keyboard,1,6516.69,4156
+11,Power Bank,1,2728.69,1843
+12,USB Pendrive,1,7090.82,4797
+13,External Hard Disk,1,5619.61,4048
+14,WiFi Router,1,2850.22,1878
+15,Smart Watch,1,3586.34,2338
+16,Bluetooth Speaker,1,855.08,622
+17,Gaming Monitor,1,3068.43,2193
+18,Printer,1,4649.23,3516
+19,Webcam,1,6104.69,3998
+20,Tablet,1,685.55,544
+21,Air Conditioner,1,4367.38,3414
+22,Ceiling Fan,1,2312.2,1638
+23,Refrigerator,1,6815.82,4650
+24,Microwave Oven,1,4539.28,3376
+25,Vacuum Cleaner,1,1090.14,825
+26,Office Chair,2,6394.66,4394
+27,Dining Table,2,1948.97,1315
+28,Study Table,2,3102.47,2215
+29,Bookshelf,2,4862.09,3722
+30,Wooden Bed,2,4886.57,3496
+31,Wardrobe,2,4689.1,3455
+32,Sofa Set,2,3485.72,2529
+33,Coffee Table,2,2990.95,2287
+34,TV Unit,2,1499.3,1035
+35,Computer Desk,2,4634.23,3783
+36,Recliner,2,3179.83,2424
+37,Shoe Rack,2,1202.74,995
+38,Side Table,2,4863.24,3698
+39,Dressing Table,2,4969.82,3892
+40,Cabinet,2,3294.7,2726
+41,Bar Stool,2,4756.81,3757
+42,Plastic Chair,2,3540.36,2399
+43,Foldable Table,2,3628.4,2892
+44,Cupboard,2,4237.81,3093
+45,Storage Rack,2,149.09,109
+46,Office Desk,2,4994.26,3645
+47,Bean Bag,2,5517.96,4171
+48,Kitchen Cabinet,2,1454.22,1014
+49,Dining Chair,2,7044.61,4819
+50,Computer Chair,2,4796.56,3215
+51,Basmati Rice,3,473.0,365
+52,Wheat Flour,3,456.08,291
+53,Sugar,3,6856.93,4390
+54,Salt,3,6295.75,4684
+55,Tea,3,2301.18,1695
+56,Coffee,3,6282.35,4171
+57,Cooking Oil,3,949.87,697
+58,Maggi,3,5876.75,4325
+59,Biscuits,3,6242.75,4397
+60,Milk,3,648.79,453
+61,Butter,3,4176.58,2627
+62,Cheese,3,5009.01,3402
+63,Eggs,3,1519.47,1114
+64,Bread,3,5691.68,4462
+65,Toor Dal,3,627.56,504
+66,Moong Dal,3,4868.1,3258
+67,Chana Dal,3,4419.62,3634
+68,Soft Drink,3,6276.47,4011
+69,Fruit Juice,3,5194.26,3618
+70,Honey,3,3344.21,2547
+71,Corn Flakes,3,3301.25,2616
+72,Oats,3,3594.34,2880
+73,Pasta,3,6265.27,4154
+74,Tomato Ketchup,3,4177.33,3121
+75,Green Tea,3,3198.08,2294
+76,Men T-Shirt,4,575.69,371
+77,Women T-Shirt,4,4474.94,3464
+78,Jeans,4,1231.16,985
+79,Formal Shirt,4,2779.51,1796
+80,Jacket,4,559.59,394
+81,Kurti,4,3329.29,2164
+82,Saree,4,3892.61,2541
+83,Sneakers,4,1925.99,1559
+84,Sports Shoes,4,362.29,227
+85,Sandals,4,2730.37,2201
+86,Cap,4,2219.1,1835
+87,Wallet,4,5926.22,4569
+88,Handbag,4,3211.77,2029
+89,Belt,4,3124.08,1961
+90,Watch,4,503.21,363
+91,Hoodie,4,3855.69,2702
+92,Sweater,4,1040.57,692
+93,Shorts,4,5686.15,4284
+94,Track Pants,4,5090.94,3378
+95,Socks,4,4069.88,2556
+96,Scarf,4,3031.29,2362
+97,Blazer,4,4357.49,3153
+98,Tie,4,4685.87,3532
+99,Leather Shoes,4,810.58,670
+100,Flip Flops,4,7024.64,4524
+101,Cricket Bat,5,4059.57,2661
+102,Football,5,152.97,105
+103,Badminton Racket,5,432.5,313
+104,Tennis Ball,5,5935.51,4759
+105,Basketball,5,4279.25,3456
+106,Yoga Mat,5,3220.23,2403
+107,Gym Gloves,5,4107.52,3252
+108,Skipping Rope,5,3087.77,2456
+109,Dumbbells,5,2125.46,1758
+110,Protein Shaker,5,1205.64,970
+111,Helmet,5,625.32,486
+112,Cycling Gloves,5,1678.44,1271
+113,Football Shoes,5,6266.14,4180
+114,Cricket Ball,5,3281.33,2566
+115,Batting Pads,5,4578.03,3515
+116,Sports Bottle,5,191.93,139
+117,Fitness Band,5,3399.95,2736
+118,Resistance Band,5,2717.46,1902
+119,Treadmill,5,1703.46,1118
+120,Exercise Bike,5,2165.29,1628
+121,Punching Bag,5,4807.03,3160
+122,Chess Board,5,1140.62,765
+123,Carrom Board,5,1431.46,1085
+124,Table Tennis Bat,5,4296.62,3427
+125,Volleyball,5,5478.46,3726
+126,Python Programming,6,3809.56,2992
+127,SQL Fundamentals,6,3893.68,2936
+128,Data Science Handbook,6,5786.03,3930
+129,Machine Learning Basics,6,6103.5,3919
+130,Clean Code,6,1350.22,855
+131,Atomic Habits,6,152.12,119
+132,Rich Dad Poor Dad,6,1565.01,984
+133,The Alchemist,6,4703.95,3076
+134,Think and Grow Rich,6,5931.76,4887
+135,Deep Work,6,4590.18,3549
+136,The Psychology of Money,6,3504.88,2533
+137,Ikigai,6,2240.84,1855
+138,Harry Potter,6,5611.45,4545
+139,The Hobbit,6,299.36,209
+140,Sherlock Holmes,6,2938.97,2179
+141,Wings of Fire,6,6024.23,4257
+142,Zero to One,6,3191.7,2119
+143,The Lean Startup,6,4900.47,3117
+144,The Intelligent Investor,6,6575.26,4637
+145,Operating Systems,6,1637.08,1327
+146,Computer Networks,6,2243.95,1718
+147,DBMS Concepts,6,7303.74,4988
+148,Algorithms,6,1676.73,1330
+149,Digital Marketing,6,1750.33,1309
+150,Business Analytics,6,6347.33,4512
+151,Face Wash,7,1681.89,1190
+152,Moisturizer,7,5243.8,4198
+153,Shampoo,7,4567.0,3040
+154,Conditioner,7,347.83,220
+155,Hair Oil,7,6251.35,4998
+156,Body Lotion,7,2832.39,1813
+157,Face Cream,7,3899.47,2782
+158,Sunscreen,7,1014.03,722
+159,Lip Balm,7,380.4,304
+160,Perfume,7,3926.08,2844
+161,Deodorant,7,3824.95,3156
+162,Face Serum,7,6240.95,4940
+163,Body Wash,7,1648.47,1205
+164,Hand Wash,7,6611.38,4646
+165,Nail Polish,7,2077.11,1469
+166,Foundation,7,2296.31,1739
+167,Compact Powder,7,803.75,601
+168,Mascara,7,3444.1,2403
+169,Lipstick,7,3556.18,2789
+170,Kajal,7,2853.24,1842
+171,Face Mask,7,5497.45,3489
+172,Hair Dryer,7,7312.28,4675
+173,Hair Straightener,7,2511.44,1930
+174,Beard Trimmer,7,2651.74,1930
+175,Electric Shaver,7,6011.83,3758
+176,Wall Clock,8,1676.55,1266
+177,Flower Vase,8,552.78,356
+178,Curtains,8,4125.87,3285
+179,Table Lamp,8,2788.61,2182
+180,LED Lights,8,2235.02,1654
+181,Wall Painting,8,7104.33,4798
+182,Mirror,8,3258.58,2682
+183,Photo Frame,8,7125.57,4918
+184,Carpet,8,4720.65,3168
+185,Cushion Cover,8,5329.03,4419
+186,Bedsheet,8,1897.32,1375
+187,Blanket,8,3010.94,1947
+188,Pillow,8,1358.25,991
+189,Sofa Cover,8,6833.4,4703
+190,Door Mat,8,1143.2,833
+191,Artificial Plant,8,3230.11,2641
+192,Decorative Bowl,8,4599.21,3696
+193,Wall Shelf,8,6421.04,4399
+194,Candle Stand,8,3517.13,2270
+195,Clock,8,2254.3,1494
+196,Indoor Plant,8,1782.29,1351
+197,Table Decor,8,1975.28,1479
+198,Room Freshener,8,961.39,750
+199,Wall Stickers,8,806.43,581
+200,Bean Cushion,8,194.92,138
+201,Pressure Cooker,9,4435.82,3144
+202,Gas Stove,9,2714.12,1930
+203,Mixer Grinder,9,1399.26,1099
+204,Frying Pan,9,3093.6,2520
+205,Cookware Set,9,3305.72,2714
+206,Knife Set,9,1964.72,1542
+207,Cutting Board,9,2002.88,1519
+208,Lunch Box,9,3860.87,2944
+209,Water Bottle,9,1280.61,958
+210,Storage Container,9,4160.86,3148
+211,Spice Rack,9,1319.58,1074
+212,Dinner Set,9,5719.7,4296
+213,Serving Tray,9,5368.42,4175
+214,Tea Kettle,9,3032.29,2185
+215,Rice Cooker,9,3150.73,2059
+216,Juicer,9,6075.74,4440
+217,Toaster,9,7335.69,4775
+218,Electric Kettle,9,7058.83,4635
+219,Dish Rack,9,2801.75,2166
+220,Glass Set,9,1428.35,985
+221,Spoon Set,9,1204.56,805
+222,Fork Set,9,390.4,304
+223,Bowl Set,9,5864.46,4854
+224,Coffee Mug,9,6779.21,4420
+225,Tiffin Box,9,3973.19,3065
+226,Remote Car,10,3475.45,2507
+227,Building Blocks,10,6505.95,4621
+228,Teddy Bear,10,6303.65,4211
+229,Puzzle Game,10,2499.34,1604
+230,Ludo,10,6174.98,4668
+231,Chess Set,10,3628.8,2305
+232,Barbie Doll,10,1767.39,1235
+233,Toy Train,10,7306.53,4650
+234,Toy Gun,10,6469.0,4377
+235,Drone Toy,10,5505.36,3584
+236,Toy Kitchen Set,10,7124.46,4866
+237,Toy Doctor Kit,10,637.27,431
+238,Action Figure,10,2385.89,1616
+239,Rubik Cube,10,5741.32,4570
+240,Skipping Rope,10,2173.31,1650
+241,Toy Bus,10,1689.89,1383
+242,Toy Tractor,10,6663.29,4444
+243,Toy Dinosaur,10,2605.63,1639
+244,Toy Helicopter,10,2383.59,1548
+245,Toy Robot,10,4416.53,2869
+246,Toy Piano,10,7462.12,4818
+247,Toy Guitar,10,2555.8,1688
+248,Water Gun,10,6263.22,4512
+249,Toy Kitchen,10,5823.67,3975
+250,Magic Cube,10,2515.13,1652
+251,Notebook,11,5735.15,4147
+252,Spiral Notebook,11,2931.72,1921
+253,Ball Pen,11,1523.69,1052
+254,Gel Pen,11,4069.21,2717
+255,Pencil,11,2356.36,1720
+256,Mechanical Pencil,11,548.18,380
+257,Highlighter,11,976.59,748
+258,Marker,11,5630.05,3847
+259,Eraser,11,714.85,521
+260,Sharpener,11,650.92,491
+261,Geometry Box,11,222.85,173
+262,Stapler,11,4867.86,3735
+263,Staple Pins,11,5920.71,3891
+264,Paper Clips,11,398.55,268
+265,Sticky Notes,11,6902.52,4718
+266,File Folder,11,5426.89,4077
+267,Clipboard,11,823.89,662
+268,Sketch Book,11,3009.09,1943
+269,Color Pencils,11,3028.82,2079
+270,Crayons,11,901.01,725
+271,Whiteboard Marker,11,2578.01,1948
+272,Correction Pen,11,2867.83,1879
+273,Glue Stick,11,7431.45,4811
+274,Scissors,11,2176.81,1596
+275,Drawing Sheet,11,3181.53,2260
+276,Air Fryer,12,5494.97,3783
+277,Electric Iron,12,2167.58,1356
+278,Mixer Grinder,12,6299.73,4595
+279,Rice Cooker,12,1598.67,1294
+280,Induction Cooktop,12,4367.54,3389
+281,Electric Kettle,12,1141.35,898
+282,Toaster,12,2533.02,1877
+283,Sandwich Maker,12,5816.15,3981
+284,Water Purifier,12,692.11,516
+285,Room Heater,12,795.13,526
+286,Air Cooler,12,4903.47,3828
+287,Ceiling Fan,12,5728.83,4497
+288,Exhaust Fan,12,6441.63,4071
+289,Vacuum Cleaner,12,2278.95,1618
+290,Dishwasher,12,5497.51,3783
+291,Washing Machine,12,670.21,530
+292,Refrigerator,12,6261.36,3970
+293,Microwave Oven,12,4522.39,2871
+294,Water Heater,12,6778.18,4583
+295,Chimney,12,653.58,500
+296,Hand Blender,12,1559.49,1199
+297,Coffee Maker,12,1798.89,1232
+298,Food Processor,12,4826.19,3206
+299,Juicer,12,794.85,577
+300,Steam Iron,12,2766.84,2185
+301,Vitamin C Tablets,13,1310.94,918
+302,Multivitamin Capsules,13,2964.89,1973
+303,Protein Powder,13,750.99,479
+304,Fish Oil Capsules,13,5927.25,4375
+305,Digital Thermometer,13,6692.38,4814
+306,Blood Pressure Monitor,13,1153.8,869
+307,Pulse Oximeter,13,5309.22,3325
+308,First Aid Kit,13,4264.01,3385
+309,Hand Sanitizer,13,7295.65,4582
+310,Face Mask,13,2077.7,1453
+311,Pain Relief Spray,13,3572.17,2582
+312,Heating Pad,13,2195.87,1638
+313,Knee Support,13,1875.63,1264
+314,Back Support Belt,13,3022.93,2465
+315,Weighing Scale,13,6283.61,4122
+316,Glucose Meter,13,5575.49,4304
+317,Bandage Roll,13,2589.29,1705
+318,Cotton Pads,13,4227.75,3489
+319,Antiseptic Liquid,13,6002.98,3866
+320,Electrolyte Powder,13,942.36,702
+321,Yoga Block,13,1404.92,1040
+322,Massage Roller,13,4774.33,3875
+323,Resistance Tube,13,5436.53,4410
+324,Eye Drops,13,1426.83,1066
+325,Cold Pack,13,4531.9,2987
+326,Car Cover,14,5476.84,4256
+327,Bike Cover,14,2741.95,1956
+328,Engine Oil,14,1343.51,1061
+329,Car Shampoo,14,4338.33,2775
+330,Microfiber Cloth,14,2562.99,2006
+331,Tyre Inflator,14,5778.59,4418
+332,Car Vacuum Cleaner,14,2434.6,1609
+333,Phone Holder,14,4772.12,3218
+334,Seat Cover,14,6244.5,3995
+335,Steering Cover,14,2489.52,2033
+336,Car Perfume,14,4401.35,3666
+337,Jump Starter,14,2712.55,1969
+338,Toolkit,14,7183.48,4927
+339,Air Pressure Gauge,14,4179.75,3405
+340,Helmet,14,6555.92,4231
+341,Bike Gloves,14,2641.35,1688
+342,LED Headlight,14,7259.42,4792
+343,Dash Camera,14,1090.32,881
+344,Car Charger,14,4629.41,3381
+345,Cleaning Brush,14,1184.62,887
+346,Fuel Can,14,1715.13,1382
+347,Tow Rope,14,1087.0,801
+348,Emergency Kit,14,5328.02,3627
+349,Windshield Cleaner,14,4349.64,3610
+350,Wiper Blades,14,927.98,658
+351,Dog Food,15,7151.04,4492
+352,Cat Food,15,1435.25,999
+353,Bird Feed,15,2466.48,1626
+354,Fish Food,15,1968.53,1498
+355,Pet Shampoo,15,1004.01,815
+356,Pet Soap,15,3426.28,2303
+357,Dog Collar,15,5828.52,4602
+358,Dog Leash,15,1314.76,921
+359,Pet Bed,15,5117.88,3233
+360,Pet Bowl,15,6404.73,4595
+361,Cat Litter,15,5905.5,3873
+362,Pet Toy Ball,15,2886.83,2086
+363,Chew Bone,15,2997.43,2292
+364,Pet Comb,15,1213.94,811
+365,Pet Nail Cutter,15,1282.07,1046
+366,Pet Carrier,15,4182.27,2826
+367,Aquarium Pump,15,3797.63,2513
+368,Bird Cage,15,3210.29,2229
+369,Dog Jacket,15,240.23,192
+370,Cat Scratcher,15,5051.6,3918
+371,Pet Blanket,15,2504.7,1794
+372,Pet Water Bottle,15,5211.87,3489
+373,Training Pads,15,1675.17,1151
+374,Pet Brush,15,5274.9,4359
+375,Pet Toothbrush,15,2056.02,1380
+376,Gold Ring,16,4354.33,3082
+377,Silver Ring,16,2251.49,1593
+378,Diamond Ring,16,4890.75,4004
+379,Gold Necklace,16,5233.05,3339
+380,Silver Necklace,16,903.65,648
+381,Pearl Necklace,16,7681.71,4842
+382,Gold Chain,16,6238.18,3999
+383,Silver Chain,16,5321.3,4176
+384,Bracelet,16,5098.61,3986
+385,Gold Bracelet,16,6532.03,4876
+386,Silver Bracelet,16,2573.58,1915
+387,Earrings,16,1602.22,1028
+388,Stud Earrings,16,4800.57,3603
+389,Hoop Earrings,16,2209.79,1403
+390,Pendant,16,4973.73,3979
+391,Anklet,16,2965.87,2077
+392,Bangle Set,16,1023.43,714
+393,Nose Pin,16,342.84,223
+394,Mangalsutra,16,2703.63,1737
+395,Brooch,16,4959.11,3672
+396,Cufflinks,16,7121.8,4667
+397,Jewellery Box,16,3225.03,2681
+398,Toe Ring,16,5317.47,3858
+399,Charm Bracelet,16,5748.39,3989
+400,Diamond Pendant,16,2634.21,1984
+401,Running Shoes,17,2105.73,1612
+402,Walking Shoes,17,2738.94,1885
+403,Formal Shoes,17,5051.32,3327
+404,Leather Shoes,17,215.36,160
+405,Sports Shoes,17,6520.05,4602
+406,Sneakers,17,7675.62,4853
+407,Canvas Shoes,17,877.01,622
+408,Sandals,17,5996.82,4157
+409,Slippers,17,1743.29,1141
+410,Flip Flops,17,5004.67,3175
+411,Loafers,17,6909.65,4878
+412,Boots,17,5294.1,4168
+413,High Heels,17,5598.11,3556
+414,Wedges,17,3162.02,2117
+415,Ballet Flats,17,2543.8,2086
+416,School Shoes,17,2698.66,1808
+417,Trekking Shoes,17,5185.04,3862
+418,Football Shoes,17,7131.58,4479
+419,Cricket Shoes,17,4846.35,3288
+420,Socks,17,664.72,464
+421,Rain Boots,17,637.48,430
+422,Sliders,17,2292.19,1629
+423,Ethnic Sandals,17,548.33,377
+424,Casual Shoes,17,3817.2,2694
+425,Running Socks,17,6268.62,4257
+426,Baby Diapers,18,4752.97,3487
+427,Baby Wipes,18,1004.3,670
+428,Baby Powder,18,3276.85,2415
+429,Baby Lotion,18,1194.48,885
+430,Baby Shampoo,18,6450.81,4191
+431,Baby Soap,18,4754.42,3290
+432,Baby Oil,18,5375.93,3533
+433,Baby Feeding Bottle,18,5299.48,3974
+434,Baby Bib,18,6680.61,4978
+435,Baby Blanket,18,937.56,694
+436,Baby Pillow,18,213.22,161
+437,Baby Towels,18,3353.17,2508
+438,Baby Toothbrush,18,3464.42,2426
+439,Baby Toothpaste,18,3285.81,2498
+440,Baby Comb,18,7092.05,4947
+441,Baby Nail Cutter,18,4649.83,3803
+442,Baby Stroller,18,611.75,388
+443,Baby Walker,18,515.22,324
+444,Baby Carrier,18,5553.94,3917
+445,Baby Cradle,18,3049.59,2413
+446,Baby Toys,18,3481.57,2648
+447,Baby Pacifier,18,365.53,288
+448,Baby Food,18,5045.29,3796
+449,Baby Laundry Detergent,18,6957.04,4455
+450,Baby Bath Tub,18,1824.5,1264
+451,Acoustic Guitar,19,4760.73,3489
+452,Electric Guitar,19,6544.67,4495
+453,Keyboard,19,1120.78,721
+454,Digital Piano,19,1479.41,955
+455,Drum Set,19,2230.74,1757
+456,Tabla,19,7525.19,4708
+457,Harmonica,19,151.96,103
+458,Violin,19,5094.0,3284
+459,Flute,19,5528.44,3900
+460,Ukulele,19,1210.95,791
+461,Microphone,19,462.27,366
+462,Studio Headphones,19,2051.96,1319
+463,Guitar Strings,19,3682.4,2380
+464,Guitar Picks,19,4808.82,3187
+465,Music Stand,19,273.31,174
+466,Amplifier,19,1825.28,1396
+467,MIDI Keyboard,19,2932.95,2171
+468,DJ Controller,19,2586.11,1817
+469,Bluetooth Speaker,19,6542.26,4663
+470,Audio Mixer,19,6459.03,4577
+471,XLR Cable,19,5689.92,3828
+472,Metronome,19,1032.07,732
+473,Capo,19,6537.0,4117
+474,Tambourine,19,6154.74,4942
+475,Cajon,19,4087.47,3042
+476,Garden Shovel,20,7039.82,4501
+477,Watering Can,20,3872.0,3012
+478,Garden Hose,20,3837.46,3067
+479,Pruning Shears,20,6249.46,4399
+480,Hand Trowel,20,4176.55,3301
+481,Garden Gloves,20,2738.78,1719
+482,Plant Pots,20,2048.66,1704
+483,Seed Pack,20,1280.59,1040
+484,Organic Fertilizer,20,4551.97,3481
+485,Compost Bin,20,3309.25,2278
+486,Lawn Mower,20,880.93,612
+487,Grass Cutter,20,772.76,625
+488,Spray Bottle,20,6329.31,4630
+489,Plant Stand,20,7632.07,4895
+490,Hanging Planter,20,561.12,414
+491,Garden Rake,20,3631.68,2388
+492,Garden Fork,20,7040.67,4495
+493,Bird Feeder,20,429.93,285
+494,Outdoor Planter,20,2295.48,1615
+495,Garden Bench,20,2018.51,1608
+496,Solar Garden Light,20,5899.56,4452
+497,Plant Labels,20,4421.59,2869
+498,Garden Scissors,20,4939.95,3449
+499,Drip Irrigation Kit,20,4163.01,3429
+500,Wheelbarrow,20,5568.31,4494

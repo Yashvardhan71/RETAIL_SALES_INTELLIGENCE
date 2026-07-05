@@ -1,0 +1,201 @@
+employee_id,employee_name,designation,store_id
+1,Qarin Tailor,Sales Executive,1
+2,Pranit Patla,Sales Executive,1
+3,Girindra Sachdev,Supervisor,1
+4,Xavier Madan,Store Manager,1
+5,Warjas Nadkarni,Sales Executive,1
+6,Raagini Sampath,Sales Executive,1
+7,Jhalak Pillai,Supervisor,1
+8,Damini Pingle,Sales Executive,1
+9,Janani Dayal,Sales Executive,1
+10,Girindra Bajwa,Sales Executive,1
+11,Divya Peri,Sales Executive,2
+12,Zehaan Reddy,Sales Executive,2
+13,Anirudh Dar,Sales Executive,2
+14,Kalpit Chatterjee,Supervisor,2
+15,Tamanna Narain,Sales Executive,2
+16,Kavya Keer,Sales Executive,2
+17,Qasim Ghose,Sales Executive,2
+18,Veer Wali,Store Manager,2
+19,Eesha Maharaj,Supervisor,2
+20,Qabil Zacharia,Sales Executive,2
+21,Vasatika Sahni,Sales Executive,3
+22,Chatura Narayan,Sales Executive,3
+23,Kamya Khalsa,Supervisor,3
+24,Bhavna Gandhi,Sales Executive,3
+25,David Mani,Sales Executive,3
+26,Henry Kadakia,Sales Executive,3
+27,Simon Aurora,Sales Executive,3
+28,Mohini Ahluwalia,Sales Executive,3
+29,Advika Dara,Store Manager,3
+30,Banjeet Bail,Supervisor,3
+31,Sai Sahota,Sales Executive,4
+32,Nathan Raval,Sales Executive,4
+33,Yoshita Karnik,Sales Executive,4
+34,Gaurang Sant,Sales Executive,4
+35,Amaira Chandran,Store Manager,4
+36,Sanaya Manne,Supervisor,4
+37,Jason Arora,Supervisor,4
+38,Yahvi Dhaliwal,Sales Executive,4
+39,Eesha Tak,Sales Executive,4
+40,Chakradev Mannan,Sales Executive,4
+41,Ansh Deep,Sales Executive,5
+42,Janani Baria,Sales Executive,5
+43,Samuel Vohra,Supervisor,5
+44,Nandini Andra,Supervisor,5
+45,Nakul Soni,Sales Executive,5
+46,Karan Kata,Sales Executive,5
+47,Oeshi Dey,Sales Executive,5
+48,Bishakha De,Store Manager,5
+49,Viraj Aggarwal,Sales Executive,5
+50,Vasudha Wadhwa,Sales Executive,5
+51,Qabil Brahmbhatt,Sales Executive,6
+52,Balveer Bandi,Sales Executive,6
+53,Panini Magar,Sales Executive,6
+54,Quincy Koshy,Sales Executive,6
+55,Akshay Rajagopalan,Store Manager,6
+56,Waida Parmar,Supervisor,6
+57,Alka Bhargava,Supervisor,6
+58,Nisha Pai,Sales Executive,6
+59,Ishita Nadig,Sales Executive,6
+60,Rachit Behl,Sales Executive,6
+61,Faris Oza,Supervisor,7
+62,Aahana Minhas,Sales Executive,7
+63,Tanveer Gole,Sales Executive,7
+64,Harini Pingle,Sales Executive,7
+65,Eshana Maharaj,Sales Executive,7
+66,Charan Ratta,Sales Executive,7
+67,Lila Sankar,Store Manager,7
+68,Champak Bala,Sales Executive,7
+69,Saumya Menon,Sales Executive,7
+70,Udant Shroff,Supervisor,7
+71,Manan Som,Sales Executive,8
+72,Yachana Mital,Sales Executive,8
+73,Krish Jaggi,Sales Executive,8
+74,Jai Kala,Sales Executive,8
+75,Tanay De,Sales Executive,8
+76,Nandini Singh,Supervisor,8
+77,Teerth Shanker,Supervisor,8
+78,Vrinda Krishnamurthy,Sales Executive,8
+79,Matthew Garg,Store Manager,8
+80,Hemal Barman,Sales Executive,8
+81,Teerth Ravel,Supervisor,9
+82,Jairaj Prasad,Sales Executive,9
+83,Vansha Kadakia,Sales Executive,9
+84,Qabil Walla,Sales Executive,9
+85,Urmi Munshi,Supervisor,9
+86,Om Kaur,Sales Executive,9
+87,Osha Banerjee,Sales Executive,9
+88,Rachit Nanda,Store Manager,9
+89,Aryan Lal,Sales Executive,9
+90,Peter Edwin,Sales Executive,9
+91,Nimrat Pau,Store Manager,10
+92,Gaurika Dayal,Sales Executive,10
+93,Yashoda Karpe,Sales Executive,10
+94,Jasmit Arora,Supervisor,10
+95,Hemani Sheth,Sales Executive,10
+96,Dominic Muni,Supervisor,10
+97,Aarav Dada,Sales Executive,10
+98,Upma Gade,Sales Executive,10
+99,Mugdha Goswami,Sales Executive,10
+100,Anmol Sani,Sales Executive,10
+101,Omaja Deshmukh,Sales Executive,11
+102,Maanav Gara,Sales Executive,11
+103,Abha Warrior,Supervisor,11
+104,Rayaan Garg,Supervisor,11
+105,Unni Shere,Store Manager,11
+106,Neel Gandhi,Sales Executive,11
+107,Indira Seshadri,Sales Executive,11
+108,Yug Chahal,Sales Executive,11
+109,Chatresh Subramaniam,Sales Executive,11
+110,Upma Grewal,Sales Executive,11
+111,Janaki Murty,Sales Executive,12
+112,Priya Dixit,Sales Executive,12
+113,Lohit Sinha,Supervisor,12
+114,Tanveer Dara,Sales Executive,12
+115,Chandani Biswas,Supervisor,12
+116,Balvan Madan,Sales Executive,12
+117,Zehaan Saha,Sales Executive,12
+118,Omaja Jaggi,Sales Executive,12
+119,Nicholas Korpal,Store Manager,12
+120,Tarak Batta,Sales Executive,12
+121,Chanakya Chandra,Sales Executive,13
+122,Balendra Dada,Sales Executive,13
+123,Girik Goda,Sales Executive,13
+124,Januja Hari,Sales Executive,13
+125,Gagan Keer,Store Manager,13
+126,Omisha Mahajan,Supervisor,13
+127,Gayathri Swaminathan,Supervisor,13
+128,Zansi Mistry,Sales Executive,13
+129,Xalak Boase,Sales Executive,13
+130,Nimrat Pandit,Sales Executive,13
+131,Urvi Nigam,Sales Executive,14
+132,Xalak Jha,Store Manager,14
+133,Gautam Chaudhary,Sales Executive,14
+134,Chavvi Murthy,Sales Executive,14
+135,George Bail,Supervisor,14
+136,Eshana Khare,Sales Executive,14
+137,Om Bhardwaj,Sales Executive,14
+138,Maanas More,Supervisor,14
+139,Om Shroff,Sales Executive,14
+140,Turvi Chand,Sales Executive,14
+141,Laksh Wason,Sales Executive,15
+142,Amaira Dass,Supervisor,15
+143,Amrita Golla,Sales Executive,15
+144,Hemang Lad,Sales Executive,15
+145,Harshil Vohra,Sales Executive,15
+146,Meghana Wali,Store Manager,15
+147,Turvi Setty,Sales Executive,15
+148,Parth Gala,Supervisor,15
+149,Xavier Balan,Sales Executive,15
+150,Yutika Mani,Sales Executive,15
+151,Azaan Mallick,Sales Executive,16
+152,Vamakshi Shan,Sales Executive,16
+153,Jason Sharaf,Sales Executive,16
+154,Jyoti Sawhney,Sales Executive,16
+155,Chanakya Dubey,Sales Executive,16
+156,Vritti Nori,Supervisor,16
+157,Yamini Nadkarni,Sales Executive,16
+158,Yashasvi Zachariah,Supervisor,16
+159,Mohammed Sagar,Store Manager,16
+160,Nicholas Chaudhry,Sales Executive,16
+161,Advika Sunder,Supervisor,17
+162,Sudiksha Chaudhari,Sales Executive,17
+163,Ikbal Hayer,Sales Executive,17
+164,Ekanta Dhar,Sales Executive,17
+165,Devika Banerjee,Sales Executive,17
+166,Pushti Dua,Sales Executive,17
+167,Upasna Prabhu,Supervisor,17
+168,Widisha Andra,Sales Executive,17
+169,Simon Patla,Sales Executive,17
+170,Rushil Peri,Store Manager,17
+171,Aadhya Magar,Sales Executive,18
+172,Lakshit Deshpande,Sales Executive,18
+173,Vasudha Peri,Sales Executive,18
+174,Ishwar Gill,Supervisor,18
+175,Yashasvi Grover,Sales Executive,18
+176,Pooja Bera,Sales Executive,18
+177,Aayush Walia,Supervisor,18
+178,Dhruv Madan,Store Manager,18
+179,Advik Bala,Sales Executive,18
+180,Sneha Chaudhari,Sales Executive,18
+181,Wahab D’Alia,Sales Executive,19
+182,Jason Khatri,Sales Executive,19
+183,Priya Krishnamurthy,Sales Executive,19
+184,Wridesh Taneja,Supervisor,19
+185,Ekaja Rai,Sales Executive,19
+186,Rushil Padmanabhan,Sales Executive,19
+187,Gaurav Mukherjee,Sales Executive,19
+188,Zashil Ratti,Sales Executive,19
+189,Warinder Kapoor,Store Manager,19
+190,Zayyan Narasimhan,Supervisor,19
+191,Xalak Batra,Sales Executive,20
+192,Nathan Narula,Supervisor,20
+193,Qasim Zacharia,Supervisor,20
+194,Forum Golla,Sales Executive,20
+195,Daksh Divan,Store Manager,20
+196,Ekta Srivastava,Sales Executive,20
+197,Rudra Pal,Sales Executive,20
+198,Shivani Nagy,Sales Executive,20
+199,Yashodhara Nadig,Sales Executive,20
+200,Jackson Hari,Sales Executive,20

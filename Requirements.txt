@@ -1,0 +1,6 @@
+pandas
+faker
+openpyxl
+sqlalchemy
+psycopg2-binary
+python-dotenv
